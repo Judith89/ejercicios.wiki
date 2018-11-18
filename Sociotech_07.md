@@ -16,12 +16,22 @@ El undimiento del Prestige.
 
 ## Plataformas de internet
 ***
-
 ### “El Postureo”
 
 Living postureo es un canal de Youtube que lleva los tópicos “millennials” al extremo, con humor, ironía y sin ofender a nadie.
 Muestran como la gente a través de los medios aparenetan un estilo de vida y un estatus que no tienen. 
 Como las redes sociales pueden ser un “engaño”. 
+
+https://youtu.be/UxNxd-W27gU 
+
+***
+
+## Sensores
+***
+### Hibridación
+
+Daito Manabe conjunto con Motoi Ishibashi, crearon el espectaculo de _Phosphere_, en la inaguración del SonarPLANTA. Fue una performance creada a partir de espejos sincronizados, maquinas de humo, rayos de luz y hasta 24 proyectores de video, todo este conjunto creó una experiencia espacial inedita.
+Se basa en el mundo geológico enmarcandose en el proyecto PLANTA de la fundación Sorigué en Balaguer.
 
 
 
