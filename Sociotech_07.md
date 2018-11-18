@@ -33,6 +33,6 @@ https://youtu.be/UxNxd-W27gU
 Daito Manabe conjunto con Motoi Ishibashi, crearon el espectaculo de _Phosphere_, en la inaguración del SonarPLANTA. Fue una performance creada a partir de espejos sincronizados, maquinas de humo, rayos de luz y hasta 24 proyectores de video, todo este conjunto creó una experiencia espacial inedita.
 Se basa en el mundo geológico enmarcandose en el proyecto PLANTA de la fundación Sorigué en Balaguer.
 
-
+https://youtu.be/tI3fUuxdvXU
 
 
