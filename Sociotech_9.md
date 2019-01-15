@@ -51,3 +51,7 @@ La intersección del arte tradicional con la tecnología moderna ha impulsado en
 6)
 http://frllorens.com/artesania-tecnologia-combinacio-guanyadora/
 Artesanía y tecnología, una combinación ganadora
+
+
+
+
