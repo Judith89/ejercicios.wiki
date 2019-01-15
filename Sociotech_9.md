@@ -59,3 +59,7 @@ Artesanía y tecnología, una combinación ganadora
 
 ![1e66eba2-5b3a-4ff4-955d-2cacfc9bacd6](https://user-images.githubusercontent.com/44006298/51207500-408fa080-190b-11e9-8c9a-b87c54cf7cb9.JPG)
 
+![928daaf6-f6db-411d-b886-1cc54ffd00e1](https://user-images.githubusercontent.com/44006298/51207490-38cffc00-190b-11e9-83e7-6e2d5d1e6a22.JPG)
+
+![831df4fe-60b3-4d0e-b60b-9e9f1c392830](https://user-images.githubusercontent.com/44006298/51207482-32418480-190b-11e9-866b-720bc8e3f3ca.JPG)
+
